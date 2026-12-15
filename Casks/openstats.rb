@@ -1,13 +1,13 @@
 cask "openstats" do
   arch arm: "AppleSilicon", intel: "Intel"
 
-  version "0.7.6"
-  sha256 arm:   "443e0328d6ad5ba1ab375146b0ab02386418ed70cb18d2b88eb9ae4cba132df9",
-         intel: "40bb4190d2b940e347b6d81c8fee217e9ce95410b758d2cb465eed79736c7520"
+  version "0.8.0"
+  sha256 arm:   "5f093e4514cd572a14c0c075898b61fc62edd9c6f619d686f321a652128ac600",
+         intel: "2c9debf570ee3a37c6d39efc37f80f2b3f60cf04b5606c90c9b23401aa9e3af5"
 
   url "https://getopenstats.com/download/OpenStats-#{version}-#{arch}.dmg"
   name "OpenStats"
-  desc "Menu bar system monitor with fan control, keep-awake and cleanup"
+  desc "Menu bar system monitor with fan control and keep-awake"
   homepage "https://getopenstats.com/"
 
   # 新版本以官网的在线升级清单为准
