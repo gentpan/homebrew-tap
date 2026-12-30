@@ -1,9 +1,9 @@
 cask "openstats" do
   arch arm: "AppleSilicon", intel: "Intel"
 
-  version "0.8.1"
-  sha256 arm:   "e1b19a9b03909528065d5cfc821e24aa50b0770cf1ab0bbfcfc95e371db04805",
-         intel: "925a9c2374dd59dc1ecbe5d9269c8575f65ef4c05bf805a64c6b70b4474186d6"
+  version "0.8.2"
+  sha256 arm:   "694cc23f805839ccd1c47f725ac7bfa321441c83158427fd1534c3e1572bc69b",
+         intel: "26bdfca8da7b7b27bb44623734a44e6e538031cb38ceed3e7f8a4f388e5ce6e5"
 
   url "https://getopenstats.com/download/OpenStats-#{version}-#{arch}.dmg"
   name "OpenStats"
